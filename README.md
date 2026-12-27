@@ -1,1 +1,3 @@
-# arktur-apps.github.io
+# Arktur
+
+Página de Arktur y política de privacidad de Planigasto.
